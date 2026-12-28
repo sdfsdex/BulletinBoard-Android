@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Доска объявлений</string>
+
+    <!-- Авторизация -->
+    <string name="auth_title_login">Вход в аккаунт</string>
+    <string name="auth_title_register">Регистрация</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_full_name">ФИО / Имя</string>
+    <string name="btn_login">Войти</string>
+    <string name="btn_register">Зарегистрироваться</string>
+    <string name="switch_to_register">Нет аккаунта? Зарегистрироваться</string>
+    <string name="switch_to_login">Уже есть аккаунт? Войти</string>
+    <string name="error_empty_field">Заполните поле</string>
+    <string name="error_invalid_credentials">Неверный логин или пароль</string>
+    <string name="error_login_exists">Пользователь с таким логином уже существует</string>
+    <string name="toast_register_success">Регистрация успешна</string>
+    <string name="hint_demo_creds">Демо: admin / admin123 или user / user123</string>
+
+    <!-- Навигация -->
+    <string name="nav_catalog">Каталог</string>
+    <string name="nav_cart">Корзина</string>
+    <string name="nav_add">Добавить</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Каталог -->
+    <string name="search_hint">Поиск объявлений…</string>
+    <string name="all_categories">Все категории</string>
+    <string name="empty_catalog">Объявления не найдены</string>
+    <string name="price_format">%1$.0f ₽</string>
+    <string name="category_label">Категория: %1$s</string>
+    <string name="author_label">Продавец: %1$s</string>
+
+    <!-- Детали -->
+    <string name="detail_title">Объявление</string>
+    <string name="btn_add_to_cart">В корзину</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="toast_added_to_cart">Добавлено в корзину</string>
+    <string name="snackbar_deleted">Объявление удалено</string>
+
+    <!-- Корзина -->
+    <string name="cart_title">Корзина</string>
+    <string name="cart_empty">Корзина пуста</string>
+    <string name="cart_total_format">Итого: %1$.0f ₽</string>
+    <string name="btn_checkout">Оформить заказ</string>
+    <string name="toast_order_created">Заказ #%1$d оформлен</string>
+    <string name="btn_plus">+</string>
+    <string name="btn_minus">−</string>
+
+    <!-- Добавление объявления -->
+    <string name="add_title">Новое объявление</string>
+    <string name="hint_product_title">Название</string>
+    <string name="hint_product_desc">Описание</string>
+    <string name="hint_product_price">Цена (₽)</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="error_invalid_price">Введите корректную цену (&gt; 0)</string>
+    <string name="toast_product_added">Объявление опубликовано</string>
+
+    <!-- Профиль -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_role_format">Роль: %1$s</string>
+    <string name="role_admin">Администратор</string>
+    <string name="role_client">Клиент</string>
+    <string name="switch_dark_theme">Тёмная тема</string>
+    <string name="btn_admin_panel">Панель администратора</string>
+    <string name="btn_logout">Выйти из аккаунта</string>
+    <string name="my_orders_title">Мои заказы</string>
+    <string name="no_orders">Заказов пока нет</string>
+    <string name="order_number_format">Заказ #%1$d — %2$.0f ₽</string>
+    <string name="order_status_format">Статус: %1$s (%2$s)</string>
+
+    <!-- Статусы заказов -->
+    <string name="status_new">Новый</string>
+    <string name="status_confirmed">Подтверждён</string>
+    <string name="status_completed">Завершён</string>
+    <string name="status_cancelled">Отменён</string>
+
+    <!-- Панель администратора -->
+    <string name="admin_title">Панель администратора</string>
+    <string name="admin_categories_title">Категории</string>
+    <string name="hint_new_category">Новая категория</string>
+    <string name="btn_add_category">Добавить категорию</string>
+    <string name="admin_orders_title">Управление заказами</string>
+    <string name="toast_category_added">Категория добавлена</string>
+    <string name="toast_category_deleted">Категория удалена</string>
+    <string name="toast_status_updated">Статус обновлён</string>
+</resources>
