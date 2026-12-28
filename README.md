@@ -24,3 +24,9 @@
 - [Руководство пользователя](doc/02_user_guide.md)
 - [Руководство системного администратора](doc/03_admin_guide.md)
 - [План тестирования (Тест-кейсы)](doc/04_test_plan.md)
+## Скриншоты
+
+![Главный экран](shot_cover_phone.png)
+![Карточка товара и панель администратора](shot_dual_phones.png)
+![Веб-версия](shot_web_catalog.png)
+![Тёмная тема Android](shot_android_dark.png)
